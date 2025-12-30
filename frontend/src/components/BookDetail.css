@@ -1,0 +1,117 @@
+.book-detail-page {
+  padding: 20px;
+}
+
+.back-link {
+  color: #666;
+  text-decoration: none;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.back-link:hover {
+  color: #3498db;
+}
+
+.book-info-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 30px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.book-info-card h1 {
+  margin: 0 0 20px;
+  font-size: 28px;
+  background: linear-gradient(90deg, #3498db, #2ecc71);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.info-item label {
+  font-size: 12px;
+  color: #999;
+  text-transform: uppercase;
+}
+
+.info-item span {
+  font-size: 16px;
+  color: #2c3e50;
+}
+
+.summary {
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+}
+
+.summary h3 {
+  margin: 0 0 10px;
+  font-size: 16px;
+  color: #2c3e50;
+}
+
+.summary p {
+  color: #666;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.holdings-section {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.holdings-section h2 {
+  margin: 0 0 15px;
+  font-size: 18px;
+  color: #2c3e50;
+}
+
+.holdings-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.holdings-table th, .holdings-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.holdings-table th {
+  color: #999;
+  font-weight: 500;
+  font-size: 13px;
+}
+
+.status-in {
+  color: #2ecc71;
+}
+
+.status-out {
+  color: #e74c3c;
+}
+
+.loading, .error {
+  padding: 50px;
+  text-align: center;
+  font-size: 18px;
+  color: #666;
+}
+

@@ -1,0 +1,14 @@
+[project]
+name = "library-backend"
+version = "0.1.0"
+description = "图书馆数据分析平台后端"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+    "jieba>=0.42.1",
+]
+
+[tool.uv]
+dev-dependencies = []
+

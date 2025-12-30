@@ -1,0 +1,67 @@
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 220px;
+  background: #fff;
+  padding: 20px 0;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.08);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 20px 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.logo span {
+  font-size: 28px;
+}
+
+.logo h2 {
+  font-size: 16px;
+  color: #2c3e50;
+  margin: 0;
+}
+
+.nav-list {
+  list-style: none;
+  padding: 20px 0;
+  margin: 0;
+}
+
+.nav-list li {
+  margin: 5px 10px;
+}
+
+.nav-list a {
+  display: block;
+  padding: 12px 20px;
+  color: #666;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: all 0.3s;
+}
+
+.nav-list a:hover {
+  background: #f5f5f5;
+  color: #2c3e50;
+}
+
+.nav-list a.active {
+  background: linear-gradient(90deg, #3498db, #2ecc71);
+  color: #fff;
+  font-weight: bold;
+}
+
+.main-content {
+  flex: 1;
+  overflow-y: auto;
+}
+
